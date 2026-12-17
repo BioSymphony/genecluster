@@ -38,4 +38,4 @@ npx -y @mermaid-js/mermaid-cli \
   --cssFile docs/diagrams/synth-theme.css
 ```
 
-The hero banner (`genecluster-retro-synth-banner.jpg`) and social preview are standalone artwork.
+The README banner (`genecluster-banner.jpg`) and social preview (`genecluster-social-preview.jpg`) are two sizes of the Botanical Blueprint artwork. The arrows show eight genes from the [sunflower chloroplast record](https://www.ncbi.nlm.nih.gov/nuccore/NC_007977.1), from `rpl20` through `petD`. The artwork preserves their order and strand direction and compresses their lengths for readability.

@@ -1,4 +1,4 @@
-![BioSymphony GeneCluster banner](docs/diagrams/genecluster-retro-synth-banner.jpg)
+![BioSymphony GeneCluster — Genome mining for AI agents. Blue sunflowers frame a row of gene arrows.](docs/diagrams/genecluster-banner.jpg)
 
 # BioSymphony GeneCluster
 
